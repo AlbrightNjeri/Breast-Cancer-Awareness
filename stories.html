@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survivor Stories - Breast Health Awareness</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-ribbon"></i>
+                    <span>Breast Health Awareness</span>
+                </div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="understanding.html">Understanding</a></li>
+                    <li><a href="early-detection.html">Early Detection</a></li>
+                    <li><a href="symptoms.html">Symptoms</a></li>
+                    <li><a href="treatment.html">Treatment</a></li>
+                    <li><a href="stories.html" class="active">Stories</a></li>
+                    <li><a href="myths.html">Myths</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                </ul>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="page-hero gradient-bg">
+        <div class="container">
+            <div class="hero-content-split">
+                <div class="hero-text-content fade-in-up">
+                    <h1 class="page-hero-title">Stories of Hope & Strength</h1>
+                    <p class="page-hero-subtitle">Real experiences from survivors, fighters, and supporters. You are not alone on this journey.</p>
+                    <div class="hero-stats-inline">
+                        <div class="stat-inline">
+                            <i class="fas fa-users"></i>
+                            <span>Millions of survivors worldwide</span>
+                        </div>
+                        <div class="stat-inline">
+                            <i class="fas fa-heart"></i>
+                            <span>Together we are stronger</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-illustration fade-in">
+                    <div class="illustration-wrapper pink-glow">
+                        <i class="fas fa-hands-helping hero-ribbon-icon"></i>
+                        <div class="illustration-placeholder">
+                            <p class="placeholder-label">[Illustration: Community support and hope]</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Share Your Story Section -->
+    <section class="section">
+        <div class="container">
+            <div class="share-story-header text-center">
+                <h2 class="section-title">Share Your Story</h2>
+                <p class="section-subtitle">Your experience can inspire and support others. Share your journey with the community.</p>
+            </div>
+
+            <div class="story-form-wrapper">
+                <form id="storyForm" class="story-submission-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="storyName"><i class="fas fa-user"></i> Your Name *</label>
+                            <input type="text" id="storyName" name="name" required placeholder="First name or nickname">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="storyAge"><i class="fas fa-calendar"></i> Age (Optional)</label>
+                            <input type="number" id="storyAge" name="age" min="1" max="120" placeholder="Your age">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="storyTitle"><i class="fas fa-heading"></i> Story Title *</label>
+                        <input type="text" id="storyTitle" name="title" required placeholder="e.g., Survivor Since 2020, Fighting Strong, Supporting My Sister">
+                        <small class="form-help">Choose a title that represents your role (Survivor, Fighter, Supporter, Caregiver)</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="storyText"><i class="fas fa-pen"></i> Your Story *</label>
+                        <textarea id="storyText" name="story" rows="6" required placeholder="Share your experience, what helped you, advice for others, or how you support someone going through this journey..."></textarea>
+                        <small class="form-help">Minimum 50 characters. Be authentic and encouraging.</small>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary btn-large">
+                            <i class="fas fa-paper-plane"></i>
+                            Share My Story
+                        </button>
+                        <button type="reset" class="btn btn-outline">
+                            <i class="fas fa-redo"></i>
+                            Reset Form
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <div id="formMessage" class="form-message" style="display: none;"></div>
+        </div>
+    </section>
+
+    <!-- Stories Grid Section -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="stories-header text-center">
+                <h2 class="section-title">Community Stories</h2>
+                <p class="section-subtitle">Read experiences shared by our community members</p>
+            </div>
+
+            <div id="storiesGrid" class="stories-grid">
+                <!-- Stories will be loaded here by JavaScript -->
+            </div>
+
+            <div id="noStoriesMessage" class="no-stories-message" style="display: none;">
+                <i class="fas fa-heart"></i>
+                <p>Be the first to share your story and inspire others!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inspirational Quotes Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title text-center">Words of Encouragement</h2>
+            <div class="quotes-grid">
+                <div class="quote-card fade-in">
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="quote-text">"You are braver than you believe, stronger than you seem, and smarter than you think."</p>
+                    <p class="quote-author">— A.A. Milne</p>
+                </div>
+
+                <div class="quote-card fade-in">
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="quote-text">"Cancer may have started the fight, but I will finish it."</p>
+                    <p class="quote-author">— Anonymous Survivor</p>
+                </div>
+
+                <div class="quote-card fade-in">
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="quote-text">"Hope is the only thing stronger than fear."</p>
+                    <p class="quote-author">— Suzanne Collins</p>
+                </div>
+
+                <div class="quote-card fade-in">
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="quote-text">"You never know how strong you are until being strong is the only choice you have."</p>
+                    <p class="quote-author">— Bob Marley</p>
+                </div>
+
+                <div class="quote-card fade-in">
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="quote-text">"Every day may not be good, but there is something good in every day."</p>
+                    <p class="quote-author">— Alice Morse Earle</p>
+                </div>
+
+                <div class="quote-card fade-in">
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="quote-text">"The human spirit is stronger than anything that can happen to it."</p>
+                    <p class="quote-author">— C.C. Scott</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Illustrations -->
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Support & Community</h2>
+            <div class="support-illustrations-grid">
+                <div class="illustration-card">
+                    <div class="illustration-placeholder medium">
+                        <i class="fas fa-users"></i>
+                        <p class="placeholder-label">[Clipart: Group of women supporting each other]</p>
+                    </div>
+                    <h3>Community Support</h3>
+                    <p>Connect with others who understand your journey. Support groups provide comfort, advice, and friendship.</p>
+                </div>
+
+                <div class="illustration-card">
+                    <div class="illustration-placeholder medium">
+                        <i class="fas fa-hands-helping"></i>
+                        <p class="placeholder-label">[Clipart: Helping hands reaching out]</p>
+                    </div>
+                    <h3>We're Here for You</h3>
+                    <p>Whether you're a patient, survivor, or supporter, you're not alone. Resources and help are available.</p>
+                </div>
+
+                <div class="illustration-card">
+                    <div class="illustration-placeholder medium">
+                        <i class="fas fa-heart"></i>
+                        <p class="placeholder-label">[Clipart: Heart with pink ribbon]</p>
+                    </div>
+                    <h3>Hope & Healing</h3>
+                    <p>Every story is unique, but hope is universal. Treatment advances give us reasons to stay positive.</p>
+                </div>
+
+                <div class="illustration-card">
+                    <div class="illustration-placeholder medium">
+                        <i class="fas fa-trophy"></i>
+                        <p class="placeholder-label">[Clipart: Victory and strength symbol]</p>
+                    </div>
+                    <h3>Celebrate Victories</h3>
+                    <p>Every milestone matters—finishing treatment, clear scans, or simply getting through a tough day.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tips for Supporters -->
+    <section class="section">
+        <div class="container">
+            <div class="supporter-guide-section">
+                <h2 class="section-title text-center">Supporting a Loved One</h2>
+                <p class="section-subtitle text-center">How to help someone going through breast cancer treatment</p>
+
+                <div class="supporter-tips-grid">
+                    <div class="supporter-tip-card">
+                        <div class="tip-number">1</div>
+                        <h3>Listen Without Judgment</h3>
+                        <p>Sometimes they need to vent, cry, or express fear. Just listen and be present without trying to fix everything.</p>
+                    </div>
+
+                    <div class="supporter-tip-card">
+                        <div class="tip-number">2</div>
+                        <h3>Offer Specific Help</h3>
+                        <p>Instead of "Let me know if you need anything," offer specific support: "Can I bring dinner Tuesday?" or "I'd like to drive you to your appointment."</p>
+                    </div>
+
+                    <div class="supporter-tip-card">
+                        <div class="tip-number">3</div>
+                        <h3>Respect Their Journey</h3>
+                        <p>Avoid comparing their experience to others or offering unsolicited advice. Every cancer journey is unique.</p>
+                    </div>
+
+                    <div class="supporter-tip-card">
+                        <div class="tip-number">4</div>
+                        <h3>Be Consistently Present</h3>
+                        <p>Treatment is a marathon, not a sprint. Check in regularly throughout the entire journey, not just at the beginning.</p>
+                    </div>
+
+                    <div class="supporter-tip-card">
+                        <div class="tip-number">5</div>
+                        <h3>Help With Practical Tasks</h3>
+                        <p>Offer to help with housework, childcare, errands, or meal preparation. These tasks can be overwhelming during treatment.</p>
+                    </div>
+
+                    <div class="supporter-tip-card">
+                        <div class="tip-number">6</div>
+                        <h3>Educate Yourself</h3>
+                        <p>Learn about their specific type of cancer and treatment. Understanding helps you provide better support.</p>
+                    </div>
+
+                    <div class="supporter-tip-card">
+                        <div class="tip-number">7</div>
+                        <h3>Acknowledge Their Feelings</h3>
+                        <p>It's okay for them to have bad days. Don't pressure them to "stay positive" all the time. Validate their emotions.</p>
+                    </div>
+
+                    <div class="supporter-tip-card">
+                        <div class="tip-number">8</div>
+                        <h3>Take Care of Yourself</h3>
+                        <p>Caregiver burnout is real. Make sure you're also getting support and taking care of your own wellbeing.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What NOT to Say Section -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="what-not-to-say-section">
+                <h2 class="section-title text-center">What NOT to Say</h2>
+                <p class="section-subtitle text-center">Well-meaning phrases that can hurt (and what to say instead)</p>
+
+                <div class="dont-say-grid">
+                    <div class="dont-say-card">
+                        <div class="dont-say-header">
+                            <i class="fas fa-times-circle"></i>
+                            <span>Don't Say:</span>
+                        </div>
+                        <p class="dont-say-text">"Everything happens for a reason."</p>
+                        <div class="instead-say">
+                            <i class="fas fa-check-circle"></i>
+                            <span><strong>Instead say:</strong> "I'm here for you. How can I support you?"</span>
+                        </div>
+                    </div>
+
+                    <div class="dont-say-card">
+                        <div class="dont-say-header">
+                            <i class="fas fa-times-circle"></i>
+                            <span>Don't Say:</span>
+                        </div>
+                        <p class="dont-say-text">"You're so lucky you caught it early."</p>
+                        <div class="instead-say">
+                            <i class="fas fa-check-circle"></i>
+                            <span><strong>Instead say:</strong> "I'm glad you're getting treatment. I'm here to help however I can."</span>
+                        </div>
+                    </div>
+
+                    <div class="dont-say-card">
+                        <div class="dont-say-header">
+                            <i class="fas fa-times-circle"></i>
+                            <span>Don't Say:</span>
+                        </div>
+                        <p class="dont-say-text">"Stay positive! You'll beat this!"</p>
+                        <div class="instead-say">
+                            <i class="fas fa-check-circle"></i>
+                            <span><strong>Instead say:</strong> "It's okay to have hard days. I'm here through all of them."</span>
+                        </div>
+                    </div>
+
+                    <div class="dont-say-card">
+                        <div class="dont-say-header">
+                            <i class="fas fa-times-circle"></i>
+                            <span>Don't Say:</span>
+                        </div>
+                        <p class="dont-say-text">"My aunt had cancer and she..."</p>
+                        <div class="instead-say">
+                            <i class="fas fa-check-circle"></i>
+                            <span><strong>Instead say:</strong> "Tell me about your experience. I want to understand what you're going through."</span>
+                        </div>
+                    </div>
+
+                    <div class="dont-say-card">
+                        <div class="dont-say-header">
+                            <i class="fas fa-times-circle"></i>
+                            <span>Don't Say:</span>
+                        </div>
+                        <p class="dont-say-text">"Let me know if you need anything."</p>
+                        <div class="instead-say">
+                            <i class="fas fa-check-circle"></i>
+                            <span><strong>Instead say:</strong> "I'm bringing dinner on Tuesday. Do you prefer chicken or pasta?"</span>
+                        </div>
+                    </div>
+
+                    <div class="dont-say-card">
+                        <div class="dont-say-header">
+                            <i class="fas fa-times-circle"></i>
+                            <span>Don't Say:</span>
+                        </div>
+                        <p class="dont-say-text">"At least it's not..."</p>
+                        <div class="instead-say">
+                            <i class="fas fa-check-circle"></i>
+                            <span><strong>Instead say:</strong> "This is hard. Your feelings are valid."</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources for Support -->
+    <section class="section">
+        <div class="container">
+            <div class="support-resources-box">
+                <h2><i class="fas fa-hands-helping"></i> Need More Support?</h2>
+                <p>Connect with support groups, counseling services, and survivor networks</p>
+                <div class="resource-buttons">
+                    <a href="resources.html" class="btn btn-primary">
+                        <i class="fas fa-link"></i>
+                        View All Resources
+                    </a>
+                    <a href="resources.html#support-groups" class="btn btn-outline">
+                        <i class="fas fa-users"></i>
+                        Find Support Groups
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section gradient-bg">
+        <div class="container">
+            <div class="cta-content text-center">
+                <i class="fas fa-info-circle cta-icon"></i>
+                <h2>Get Comprehensive Information</h2>
+                <p>Access medical resources, hotlines, and support services</p>
+                <a href="resources.html" class="btn btn-white btn-large">
+                    Explore Resources
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-ribbon"></i>
+                        <span>Breast Health</span>
+                    </div>
+                    <p>Empowering women through awareness, education, and early detection.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="understanding.html">Understanding</a></li>
+                        <li><a href="early-detection.html">Early Detection</a></li>
+                        <li><a href="symptoms.html">Symptoms</a></li>
+                        <li><a href="treatment.html">Treatment</a></li>
+                        <li><a href="stories.html">Stories</a></li>
+                        <li><a href="myths.html">Myths</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Emergency</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> Emergency: 911</li>
+                        <li><i class="fas fa-envelope"></i> support@breasthealth.org</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="https://www.who.int/news-room/fact-sheets/detail/breast-cancer" target="_blank">WHO Breast Cancer</a></li>
+                        <li><a href="https://www.breastcancer.org" target="_blank">BreastCancer.org</a></li>
+                        <li><a href="https://www.nationalbreastcancer.org" target="_blank">NBCF</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Breast Health Awareness. For educational purposes. Always consult healthcare professionals.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

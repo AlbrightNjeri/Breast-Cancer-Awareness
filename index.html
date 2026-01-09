@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breast Cancer Awareness - Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-ribbon"></i>
+                    <span>Breast Health Awareness</span>
+                </div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="understanding.html">Understanding</a></li>
+                    <li><a href="myths.html">Myths</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                </ul>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Early Detection
+                        <span class="gradient-text">Saves Lives</span>
+                    </h1>
+                    <p class="hero-description">
+                        Breast cancer is the world's most commonly diagnosed cancer with 2.3 million cases annually. 
+                        Knowledge and early screening can dramatically increase survival rates.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="understanding.html" class="btn btn-primary">
+                            Learn More
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <button class="btn btn-outline">Share Awareness</button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-heart pulse-icon"></i>
+                        <p class="placeholder-text">[Hero Image: Hands holding pink ribbon]</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Understanding Section -->
+    <section class="section understanding-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Understanding Breast Cancer</h2>
+                <p class="section-subtitle">Knowledge empowers you to make informed decisions about your health</p>
+            </div>
+            <div class="card-grid three-col">
+                <div class="info-card clickable" onclick="window.location.href='understanding.html'">
+                    <div class="card-icon">
+                        <i class="fas fa-book-medical"></i>
+                    </div>
+                    <h3>What Is Breast Cancer?</h3>
+                    <p>A disease where breast cells grow uncontrollably, forming tumors that can spread if untreated.</p>
+                    <div class="card-arrow">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+                <div class="info-card clickable" onclick="window.location.href='understanding.html#risk-factors'">
+                    <div class="card-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <h3>Risk Factors</h3>
+                    <p>Age, genetics, lifestyle, and hormonal factors can influence breast cancer risk.</p>
+                    <div class="card-arrow">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+                <div class="info-card clickable" onclick="window.location.href='understanding.html#statistics'">
+                    <div class="card-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>WHO Statistics 2024</h3>
+                    <p>2.3 million new cases annually. Leading cause of cancer death among women globally.</p>
+                    <div class="card-arrow">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Early Detection Section -->
+    <section class="section early-detection-section">
+        <div class="container">
+            <h2 class="section-title">Early Detection Guidelines</h2>
+            <div class="detection-grid">
+                <div class="detection-card">
+                    <h3>Self-Examination Steps</h3>
+                    <div class="steps-list">
+                        <div class="step-item">
+                            <div class="step-number">1</div>
+                            <p>Visual inspection in mirror with arms at sides, then raised</p>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-number">2</div>
+                            <p>Feel entire breast area using finger pads in circular motion</p>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-number">3</div>
+                            <p>Check for lumps, thickening, or changes in texture</p>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-number">4</div>
+                            <p>Examine nipples for discharge or changes</p>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-number">5</div>
+                            <p>Repeat while lying down with pillow under shoulder</p>
+                        </div>
+                    </div>
+                    <div class="image-placeholder small">
+                        <p>[Image: Self-examination illustration]</p>
+                    </div>
+                </div>
+                <div class="detection-info">
+                    <div class="timeline-card">
+                        <h3>Screening Timeline</h3>
+                        <div class="timeline-item">
+                            <div class="timeline-age">20s-30s</div>
+                            <p>Monthly self-exams, clinical exams every 3 years</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-age">40-44</div>
+                            <p>Option to start annual mammograms</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-age">45-54</div>
+                            <p>Annual mammograms recommended</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-age">55+</div>
+                            <p>Mammograms every 1-2 years</p>
+                        </div>
+                    </div>
+                    <div class="fact-card gradient-card">
+                        <h4>Early Detection Fact</h4>
+                        <p>When detected at localized stage, the 5-year survival rate is 99%. Regular screening saves lives.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Symptoms Section -->
+    <section class="section symptoms-section">
+        <div class="container">
+            <h2 class="section-title">Warning Signs & Symptoms</h2>
+            <div class="card-grid three-col">
+                <div class="symptom-card">
+                    <i class="fas fa-exclamation-circle"></i>
+                    <p>New lump or mass in breast or underarm</p>
+                </div>
+                <div class="symptom-card">
+                    <i class="fas fa-heartbeat"></i>
+                    <p>Swelling of all or part of breast</p>
+                </div>
+                <div class="symptom-card">
+                    <i class="fas fa-exclamation-circle"></i>
+                    <p>Skin dimpling or irritation</p>
+                </div>
+                <div class="symptom-card">
+                    <i class="fas fa-heartbeat"></i>
+                    <p>Nipple pain or retraction</p>
+                </div>
+                <div class="symptom-card">
+                    <i class="fas fa-exclamation-circle"></i>
+                    <p>Redness or flaky nipple/breast skin</p>
+                </div>
+                <div class="symptom-card">
+                    <i class="fas fa-heartbeat"></i>
+                    <p>Nipple discharge (other than milk)</p>
+                </div>
+            </div>
+            <div class="warning-box">
+                <i class="fas fa-info-circle"></i>
+                <p><strong>Important:</strong> These symptoms can also be caused by non-cancerous conditions. Always consult a healthcare provider for proper diagnosis.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Treatment Options -->
+    <section class="section treatment-section">
+        <div class="container">
+            <h2 class="section-title">Treatment Options</h2>
+            <div class="card-grid three-col">
+                <div class="treatment-card">
+                    <div class="treatment-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Surgery</h3>
+                    <p>Lumpectomy or mastectomy to remove cancerous tissue</p>
+                </div>
+                <div class="treatment-card">
+                    <div class="treatment-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Radiation Therapy</h3>
+                    <p>High-energy rays target and destroy cancer cells</p>
+                </div>
+                <div class="treatment-card">
+                    <div class="treatment-icon">
+                        <i class="fas fa-pills"></i>
+                    </div>
+                    <h3>Chemotherapy</h3>
+                    <p>Drugs that kill fast-growing cancer cells</p>
+                </div>
+                <div class="treatment-card">
+                    <div class="treatment-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Hormone Therapy</h3>
+                    <p>Blocks hormones that fuel certain cancers</p>
+                </div>
+                <div class="treatment-card">
+                    <div class="treatment-icon">
+                        <i class="fas fa-crosshairs"></i>
+                    </div>
+                    <h3>Targeted Therapy</h3>
+                    <p>Drugs targeting specific cancer cell characteristics</p>
+                </div>
+                <div class="treatment-card">
+                    <div class="treatment-icon">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <h3>Immunotherapy</h3>
+                    <p>Helps immune system recognize and fight cancer</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials-section">
+        <div class="container">
+            <h2 class="section-title">Share Your Story</h2>
+            
+            <div class="testimonial-form-wrapper">
+                <form id="testimonialForm" class="testimonial-form">
+                    <div class="form-group">
+                        <label for="name">Name *</label>
+                        <input type="text" id="name" name="name" required placeholder="Your name">
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="age">Age (Optional)</label>
+                            <input type="number" id="age" name="age" placeholder="Age">
+                        </div>
+                        <div class="form-group">
+                            <label for="title">Title *</label>
+                            <input type="text" id="title" name="title" required placeholder="e.g., Survivor, Supporter">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="testimonial">Your Story *</label>
+                        <textarea id="testimonial" name="testimonial" rows="4" required placeholder="Share your experience..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary full-width">
+                        Share Your Story
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+            
+            <div id="testimonialGrid" class="card-grid three-col testimonial-grid">
+                <!-- Testimonials will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Myths Preview Section -->
+    <section class="section myths-preview-section">
+        <div class="container">
+            <h2 class="section-title">Common Myths Debunked</h2>
+            <p class="section-subtitle">Separating fact from fiction about breast cancer</p>
+            <div class="card-grid two-col">
+                <div class="myth-card clickable" onclick="window.location.href='myths.html'">
+                    <div class="myth-icon false">
+                        <i class="fas fa-times"></i>
+                    </div>
+                    <h3>Myth: Men Cannot Get Breast Cancer</h3>
+                    <p>While rare, men can develop breast cancer. About 1% of all breast cancer cases occur in men.</p>
+                    <div class="card-arrow">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+                <div class="myth-card clickable" onclick="window.location.href='myths.html'">
+                    <div class="myth-icon false">
+                        <i class="fas fa-times"></i>
+                    </div>
+                    <h3>Myth: Healthy Lifestyle Guarantees Safety</h3>
+                    <p>While healthy habits reduce risk, they don't eliminate it completely. Regular screening is essential.</p>
+                    <div class="card-arrow">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+                <div class="myth-card clickable" onclick="window.location.href='myths.html'">
+                    <div class="myth-icon false">
+                        <i class="fas fa-times"></i>
+                    </div>
+                    <h3>Myth: All Breast Lumps Are Cancer</h3>
+                    <p>Most breast lumps are benign. However, all lumps should be evaluated by a healthcare professional.</p>
+                    <div class="card-arrow">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+                <div class="myth-card clickable" onclick="window.location.href='myths.html'">
+                    <div class="myth-icon false">
+                        <i class="fas fa-times"></i>
+                    </div>
+                    <h3>Myth: No Family History Means No Risk</h3>
+                    <p>Only 5-10% of breast cancers are hereditary. Most occur in people with no family history.</p>
+                    <div class="card-arrow">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="cta-center">
+                <a href="myths.html" class="btn btn-outline">
+                    View All Myths
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources CTA Section -->
+    <section class="cta-section gradient-bg">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Need Support or Information?</h2>
+                <p>Access comprehensive resources, support groups, and trusted medical information</p>
+                <a href="resources.html" class="btn btn-white">
+                    View All Resources
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-ribbon"></i>
+                        <span>Breast Health</span>
+                    </div>
+                    <p>Empowering women through awareness, education, and early detection.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="understanding.html">Understanding</a></li>
+                        <li><a href="myths.html">Myths</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Emergency</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> Emergency: 911</li>
+                        <li><i class="fas fa-envelope"></i> support@breasthealth.org</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="https://www.who.int/news-room/fact-sheets/detail/breast-cancer" target="_blank">WHO Breast Cancer</a></li>
+                        <li><a href="https://www.breastcancer.org" target="_blank">BreastCancer.org</a></li>
+                        <li><a href="https://www.nationalbreastcancer.org" target="_blank">NBCF</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Breast Health Awareness. For educational purposes. Always consult healthcare professionals.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
